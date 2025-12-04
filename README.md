@@ -1,1 +1,1 @@
-# daratypes
+# datatypes
